@@ -436,7 +436,7 @@ sup { position: relative; top: -0.25em; font-size: 0.68em; }
   z-index: 0;
   inset: 0;
   border-radius: var(--radius);
-  background: var(--brand-logo) no-repeat right 1.5rem bottom 1.5rem;
+  background: var(--brand-logo) no-repeat right 1.5rem bottom 0.4rem;
   background-size: var(--brand-size, auto 3rem);
   opacity: 0.25;
   pointer-events: none;
@@ -474,7 +474,7 @@ sup { position: relative; top: -0.25em; font-size: 0.68em; }
 .news-featured h3 {
   margin-bottom: 0.4rem;
   padding-right: 5.5rem;
-  font-size: clamp(1.15rem, 2.4vw, 1.55rem);
+  font-size: clamp(1rem, 2vw, 1.35rem);
   letter-spacing: -0.01em;
 }
 .news-featured p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; line-height: 1.6; }
